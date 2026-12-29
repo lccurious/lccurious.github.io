@@ -190,7 +190,7 @@ MS于2014年发布的Microsoft COCO数据集，已成为图像字幕的标准测
 
 ### ADE20K 数据集
 
-ADE20K 是用来做 scene parsing 的一个非常大的数据集合，包含 150 中物体类型，由 MIT CSAIL 研究组维护。数据集主页在 http://groups.csail.mit.edu/vision/datasets/ADE20K/
+ADE20K 是用来做 scene parsing 的一个非常大的数据集合，包含 150 中物体类型，由 MIT CSAIL 研究组维护。数据集主页在 https://ade20k.csail.mit.edu/
 
 ---
 

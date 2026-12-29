@@ -535,7 +535,7 @@ class Interaction(object):
 
 ### 用一个轨迹球旋转场景
 
-我们通过使用轨迹球算法来完成场景的旋转。 轨迹球是用于三维操纵场景的直观界面。 从概念上讲，轨迹球界面的功能就好像场景在透明球体内一样。 将一只手放在地球表面并推动它旋转地球。 同样，单击鼠标右键并在屏幕上移动它可以旋转场景。你可以在[OpenGL Wiki](http://www.opengl.org/wiki/Object_Mouse_Trackball)中找到更多关于轨迹球理论的信息。 在这个项目中，我们使用作为[Glumpy](https://code.google.com/p/glumpy/source/browse/glumpy/trackball.py)的一部分提供的轨迹球实施。
+我们通过使用轨迹球算法来完成场景的旋转。 轨迹球是用于三维操纵场景的直观界面。 从概念上讲，轨迹球界面的功能就好像场景在透明球体内一样。 将一只手放在地球表面并推动它旋转地球。 同样，单击鼠标右键并在屏幕上移动它可以旋转场景。你可以在[OpenGL Wiki](http://www.opengl.org/wiki/Object_Mouse_Trackball)中找到更多关于轨迹球理论的信息。 在这个项目中，我们使用作为[Glumpy](https://github.com/glumpy/glumpy/blob/master/glumpy/transforms/trackball.py)的一部分提供的轨迹球实施。
 
 我们使用`drag_to`函数与轨迹球进行交互，将鼠标的当前位置作为起始位置，并将鼠标位置的变化作为参数。
 
