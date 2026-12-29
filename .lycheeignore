@@ -140,3 +140,14 @@ reddit\.com
 ^https://zhuanlan\.zhihu\.com/p/619511222$
 # 403: https://zhuanlan.zhihu.com/p/657899967
 ^https://zhuanlan\.zhihu\.com/p/657899967$
+
+# Protocol-relative iframe misread as a local file by Lychee.
+^file://music\.163\.com/outchain/player\?type=2&id=441532&auto=0&height=66$
+
+# Historical references returning 403 or 503 during local CI (2026-12-29).
+# 403
+^https://medium\.com/mlreview/gradient-boosting-from-scratch-1e317ae4587d$
+^http://www\.blender\.org/$
+# 503
+^https://doi\.org/10\.1038/ncomms1093$
+^https://www\.nap\.edu/$
