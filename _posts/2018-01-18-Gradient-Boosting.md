@@ -45,4 +45,4 @@ P\_{error} &= \sum^{\lfloor T/2 \rfloor}\_{k=0}{T \choose k} (1-\epsilon)^{k} \e
 ---
 
 [^1]: 周志华. 机器学习[M]. Qing hua da xue chu ban she，2016.
-[^3]: <https://medium.com/mlreview/gradient-boosting-from-scratch-1e317ae4587d>
+[^3]: Prince Grover, _Gradient Boosting from Scratch_（[作者配套 Notebook](https://github.com/groverpr/Machine-Learning/blob/master/notebooks/01_Gradient_Boosting_Scratch.ipynb)）

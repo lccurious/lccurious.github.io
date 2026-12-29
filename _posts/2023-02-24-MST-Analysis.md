@@ -173,6 +173,6 @@ print(f"K_d: {res.x[0]}, F_unbound: {res.x[1]}, F_bound: {res.x[2]}")
 
 ---
 
-[^1]: Wienken, C., Baaske, P., Rothbauer, U. et al. Protein-binding assays in biological liquids using microscale thermophoresis. Nat Commun 1, 100 (2010). <https://doi.org/10.1038/ncomms1093>
+[^1]: Wienken, C., Baaske, P., Rothbauer, U. et al. Protein-binding assays in biological liquids using microscale thermophoresis. Nat Commun 1, 100 (2010). [DOI 10.1038/ncomms1093](https://pubmed.ncbi.nlm.nih.gov/20981028/)
 [^2]: <https://github.com/shepherdingelectrons/OpenMST>
 [^3]: <https://zh.khanacademy.org/science/biology/cell-signaling/mechanisms-of-cell-signaling/a/introduction-to-cell-signaling>

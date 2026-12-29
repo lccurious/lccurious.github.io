@@ -110,7 +110,7 @@ giscus_comments: true
 - [Library Genesis](http://libgen.rs/)
 - 英文文献：推荐 [CROSSREF 数据库](https://search.crossref.org/)），最后使用 Sci-Hub 数据库下载。
   - [Sci-Hub 可用网址 1](http://tool.yovisun.com/scihub/)，[可用网址 2](https://www.keyanguanjia.com/thread-511-1-1.html)。或者使用 Sci-Hub 桌面客户端：[SciHub Desktop](https://zhuanlan.zhihu.com/p/31809890)，[Sci-Hub EVA](https://github.com/leovan/SciHubEVA) 。（[四款桌面客户端软件性能评测](https://zhuanlan.zhihu.com/p/37471780)）
-- [ScienceHuβ](https://scihub.org/search/)，[The National Academies Press](https://www.nap.edu/)，[Open Access Theses and Dissertations](https://oatd.org/)
+- [ScienceHuβ](https://scihub.org/search/)，[The National Academies Press](https://www.nationalacademies.org/national-academies-press)，[Open Access Theses and Dissertations](https://oatd.org/)
 - **英文书籍搜索推荐引擎**：[Jiumo E-Book Search 鸠摩搜书](https://www.jiumodiary.com/)，[Library Genesis](http://gen.lib.rus.ec/)，[BookFi](http://bookfi.net/)，[Electronic library](http://b-ok.xyz/)，[booksc.org](http://booksc.org/)，[AvaxHome](https://avxhm.is/)，[ebookhunter](http://ebookhunter.ch/)，[bookrix](https://www.bookrix.de/)，[Free ebooks - Project Gutenberg](http://www.gutenberg.org/)，[FreeBookSpot](http://www.freebookspot.es/) ，[hathitrust](https://www.hathitrust.org/)，[PDF Drive](https://www.pdfdrive.com/)，[PDF search engine](https://pdf-downloads.net/)
 - **中文书籍搜索推荐引擎**
   - [Jiumo E-Book Search 鸠摩搜书](https://www.jiumodiary.com/)
